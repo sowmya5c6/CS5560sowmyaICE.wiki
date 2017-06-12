@@ -29,6 +29,7 @@ reference articles
 Most knowledge graph implementations use RDF triples
 
 • <rdf:subject, rdf:predicate, rdf:object> : r(s,p,o)
+
 • Temporal scoping, reification, and skolemization...
 
 ## **Importance of the knowledge graph**
@@ -42,6 +43,8 @@ Most knowledge graph implementations use RDF triples
 ***
 
 There are various steps involved in the construction of the knowledge graph as the below diagram depicts.First we need to take the raw data,then this raw data will be finally converted using the NLP operations and from a knowledge graph is constructed.
+
+![](https://github.com/sowmya5c6/CS5560sowmyaICE/blob/master/ICE1/knowledge%20graph.PNG)
 
 
 ## **Challenges of the knowledge graph**
