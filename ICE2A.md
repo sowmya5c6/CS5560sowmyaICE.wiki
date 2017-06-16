@@ -55,9 +55,15 @@ Open-domain question answering deals with questions about nearly anything, and c
 
 **Schema Knowledge Graph**
 
+***
+
+
 In this knowledge graph we will represent the data without specifying the inner details.
 
 **Data Knowledge Graph**
+
+***
+
 
 In this knowledge graph we will represent the data with its inner details.
 
