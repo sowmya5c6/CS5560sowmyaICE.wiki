@@ -1,5 +1,5 @@
 
-Google Knowledge Graph
+### Google Knowledge Graph
 
 ***
 
@@ -10,14 +10,14 @@ The Knowledge Graph is a knowledge base used by Google to enhance its search eng
 Google knowledge graph is a feature of Google that provides the appropriate and relevant information about a specific thing from millions of other web sources. You do not have browse a dozen of web pages to find answers to your queries. It helps users to get detailed information about people, a specific brand, businesses and much more. The main goal of Google knowledge graph is to provide structured information without unnecessary navigation.
 
 
-Importance of Google Knowledge Graph
+### Importance of Google Knowledge Graph
 
 ***
 
 
 Google knowledge graph is extremely important and beneficial for all the bloggers and businesses who want to see themselves on the first ranks. As a blogger, business man or content marketer, your main purpose is to provide your target audience the content they are looking for. Google knowledge graph has the same aim or goal that is why it is mandatory for you to list your website in Knowledge graph for unlimited benefits.
 
-Benefits of Google Knowledge Graph
+### Benefits of Google Knowledge Graph
 
 
 ***
@@ -32,7 +32,7 @@ There are plenty of benefits of Google knowledge graph that most of the populati
     * Keeping contact is one hectic task. Checking calls, mails, websites take a lot of effort and patience. So Google knowledge graph makes it easy to contact with the customers or viewers. Connecting is much easier and simpler with knowledge graph.
     * Google knowledge graph makes it easier to add new reviews which earlier took logging in and navigations. Now you can add your reviews with a single click.
 
-Question and Answering System
+### Question and Answering System
 
 ***
 Question answering (QA) is a computer science discipline within the fields of information retrieval and natural language processing (NLP), which is concerned with building systems that automatically answer questions posed by humans in a natural language.
@@ -50,7 +50,16 @@ Some examples of natural language document collections used for QA systems inclu
 QA research attempts to deal with a wide range of question types including: fact, list, definition, How, Why, hypothetical, semantically constrained, and cross-lingual questions.
 
     Closed-domain question answering deals with questions under a specific domain (for example, medicine or automotive maintenance), and can be seen as an easier task because NLP systems can exploit domain-specific knowledge frequently formalized in ontologies. Alternatively, closed-domain might refer to a situation where only a limited type of questions are accepted, such as questions asking for descriptive rather than procedural information. QA systems in the context of machine reading applications have also been constructed in the medical domain, for instance related to Alzheimers disease [1]
-    Open-domain question answering deals with questions about nearly anything, and can only rely on general ontologies and world knowledge. On the other hand, these systems usually have much more data available from which to extract the answer.
+    
+Open-domain question answering deals with questions about nearly anything, and can only rely on general ontologies and world knowledge. On the other hand, these systems usually have much more data available from which to extract the answer.
+
+**Schema Knowledge Graph**
+
+In this knowledge graph we will represent the data without specifying the inner details.
+
+**Data Knowledge Graph**
+
+In this knowledge graph we will represent the data with its inner details.
 
 
 
